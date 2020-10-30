@@ -1,6 +1,8 @@
 ## iOS 컨벤션
 
-- 스위프트 컨벤션 문법 : [https://soojin.ro/blog/english-for-developers-swift](https://soojin.ro/blog/english-for-developers-swift)
+- 스위프트 컨벤션 문법 
+     
+     [https://soojin.ro/blog/english-for-developers-swift](https://soojin.ro/blog/english-for-developers-swift)
 - SwiftLint 활용
 
 ### 구조
@@ -19,6 +21,6 @@
 
 ### 네트워크
 
-- URLSession
+- Alamofire
 
-[Writing a Network Layer in Swift: Protocol-Oriented Approach](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
+     [Writing a Network Layer in Swift: Protocol-Oriented Approach](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
