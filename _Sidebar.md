@@ -11,8 +11,8 @@
 - [API 명세서]()
 
 ### 🤙 팀 약속
-- [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)---%EA%B3%B5%ED%86%B5)  
-- [Github Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Github-Rules)
+- [공통](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)---%EA%B3%B5%ED%86%B5)  
+- [웹](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)-%EC%9B%B9)
 <details>
   <summary>Code Convention</summary>
   <div markdown="1">
