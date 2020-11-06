@@ -1,4 +1,4 @@
-### 🚀 IssueTracker-09
+### 🥘 IssueTracker-09
 - [개요](https://github.com/boostcamp-2020/IssueTracker-08/wiki)
 
 ### 🔖 기획서
