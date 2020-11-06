@@ -13,6 +13,19 @@
 - [공통](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)---%EA%B3%B5%ED%86%B5)  
 - [웹](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)-%EC%9B%B9)
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)---iOS)
+
+### 🍗 회의록
+<details>
+  <summary>1주차</summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/1%EC%A3%BC%EC%B0%A8_%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98_%EC%A0%95%EB%A6%AC">1주차 계획, 회의 정리</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/1%EC%A3%BC%EC%B0%A8_%EA%B7%B8%EB%A3%B9_%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">1주차 그룹 피어세션</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/1%EC%A3%BC%EC%B0%A8_%ED%9A%8C%EA%B3%A0%EB%A1%9D%F0%9F%93%92">1주차 회고록</a> </li>
+    </ul>
+  </div>
+</details>
+
 <details>
   <summary>고민했던 내용들</summary>
   <div markdown="1">
