@@ -37,3 +37,12 @@
     </ul>
   </div>
 </details>
+
+<details>
+  <summary>🌟 기술공유</summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="https://www.notion.so/SVG-1b937709b1b645059a2cd5bfc4069d78">SVG 알아보기</a> </li>
+    </ul>
+  </div>
+</details>
