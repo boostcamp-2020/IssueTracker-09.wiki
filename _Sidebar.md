@@ -26,6 +26,16 @@
   </div>
 </details>
 
+<details>
+  <summary>🍗 2주차 회의록</summary>
+  <div markdown="1">
+    <ul>
+<li> <a href="">2주차 회고록</a> 
+</li>
+    </ul>
+  </div>
+</details>
+
 
 <details>
   <summary>🙄고민했던 내용들</summary>
