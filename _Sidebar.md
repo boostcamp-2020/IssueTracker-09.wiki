@@ -7,8 +7,10 @@
 - [WEB](https://github.com/boostcamp-2020/IssueTracker-08/blob/master/sprint-web.md)
 
 ### 📃 문서
-- [DB 명세서 & 스키마](https://github.com/boostcamp-2020/IssueTracker-08/issues/15)
-- [API 명세서]()
+- [DB 명세서 & 스키마](https://user-images.githubusercontent.com/57888770/97650172-7714bc00-1a9c-11eb-895e-bf75221c0ed7.png)
+- [API 명세서](https://documenter.getpostman.com/view/12373515/TVYJ7dN1)
+- [iOS feature list](https://docs.google.com/spreadsheets/d/1c4khN9WnOH5Y188t8uiwruJ2TbhPEZDRNfFqx7ItewE/edit#gid=0)
+- [WEB feature list](https://docs.google.com/spreadsheets/d/11B1-vr6hO_qssKTyjtj2JGUXmPHSarMuYLc-kOgE3JM/edit#gid=0)
 
 ### ⚾ 팀 그라운드롤
 - [공통](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)---%EA%B3%B5%ED%86%B5)  
