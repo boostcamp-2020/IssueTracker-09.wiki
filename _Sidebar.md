@@ -17,11 +17,12 @@
 - [웹](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)-%EC%9B%B9)
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)---iOS)
 <details>
-  <summary>Code Convention</summary>
+  <summary>고민했던 내용들</summary>
   <div markdown="1">
     <ul>
-      <li> <a href="">iOS Convention</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/Javascript-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">JS Convention</a> </li>
+      <li> <a href="https://www.notion.so/Sequelize-34ce65d3fdbe4bab96493d0fffa73930">Sequelize 사용법</a> </li>
+      <li> <a href="https://www.notion.so/iOS-Assignee-label-1cfbf32c3b7b4cc49d71668524aceef6">iOS에서 Assignee과 label 관리</a> </li>
+      <li> <a href="https://www.notion.so/client-ed9aa1d4d6f340c1a79429eca521667d">client측에서 어느 시점마다 정보를 받아와야 하는가</a> </li>
     </ul>
   </div>
 </details>
