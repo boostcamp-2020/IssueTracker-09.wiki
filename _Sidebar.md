@@ -1,5 +1,5 @@
 ### 🥘 IssueTracker-09
-- [개요](https://github.com/boostcamp-2020/IssueTracker-08/wiki)
+- [개요](https://github.com/boostcamp-2020/IssueTracker-09)
 
 ### 🔖 feature list
 - [iOS feature list](https://docs.google.com/spreadsheets/d/1c4khN9WnOH5Y188t8uiwruJ2TbhPEZDRNfFqx7ItewE/edit#gid=0)
