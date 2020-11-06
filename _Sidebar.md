@@ -30,7 +30,7 @@
   <summary>🍗 2주차 회의록</summary>
   <div markdown="1">
     <ul>
-<li> <a href="">2주차 회고록</a> 
+<li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">2주차 회고록</a> 
 </li>
     </ul>
   </div>
