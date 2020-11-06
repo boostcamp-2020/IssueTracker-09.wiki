@@ -28,7 +28,7 @@
 
 
 <details>
-  <summary>고민했던 내용들</summary>
+  <summary>🙄고민했던 내용들</summary>
   <div markdown="1">
     <ul>
       <li> <a href="https://www.notion.so/Sequelize-34ce65d3fdbe4bab96493d0fffa73930">Sequelize 사용법</a> </li>
