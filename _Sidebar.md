@@ -1,4 +1,4 @@
-### 🚀 IssueTracker-08
+### 🚀 IssueTracker-09
 - [개요](https://github.com/boostcamp-2020/IssueTracker-08/wiki)
 
 ### 🔖 기획서
@@ -18,7 +18,7 @@
   <div markdown="1">
     <ul>
       <li> <a href="">iOS Convention</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-08/wiki/Javascript-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">JS Convention</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/Javascript-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">JS Convention</a> </li>
     </ul>
   </div>
 </details>
