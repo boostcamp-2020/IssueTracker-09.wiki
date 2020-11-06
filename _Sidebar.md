@@ -14,9 +14,8 @@
 - [웹](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)-%EC%9B%B9)
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-09/wiki/(%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)---iOS)
 
-### 🍗 회의록
 <details>
-  <summary>1주차</summary>
+  <summary>🍗 1주차 회의록</summary>
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/1%EC%A3%BC%EC%B0%A8_%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98_%EC%A0%95%EB%A6%AC">1주차 계획, 회의 정리</a> </li>
