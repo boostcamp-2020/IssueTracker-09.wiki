@@ -26,6 +26,16 @@
   </div>
 </details>
 
+<details>
+  <summary>🍗 2주차 회의록</summary>
+  <div markdown="1">
+    <ul>
+<li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">2주차 회고록</a> 
+</li>
+    </ul>
+  </div>
+</details>
+
 
 <details>
   <summary>🙄고민했던 내용들</summary>
@@ -34,6 +44,9 @@
       <li> <a href="https://www.notion.so/Sequelize-34ce65d3fdbe4bab96493d0fffa73930">Sequelize 사용법</a> </li>
       <li> <a href="https://www.notion.so/iOS-Assignee-label-1cfbf32c3b7b4cc49d71668524aceef6">iOS에서 Assignee과 label 관리</a> </li>
       <li> <a href="https://www.notion.so/client-ed9aa1d4d6f340c1a79429eca521667d">client측에서 어느 시점마다 정보를 받아와야 하는가</a> </li>
+      <li> <a href="https://www.notion.so/client-bf9de9bf13314d0aa584933739c2a3c3">client에서 github로 로그인하기</a> </li>
+      <li> <a href="https://www.notion.so/react-3961ea4fcf294ac5acdcb5aabcdd75d9">react에 대해서</a> </li>
+      <li> <a href="https://www.notion.so/github-Action-nginx-7c47786177174ab0b0da0e476231227d">github action / nginx</a> </li>
     </ul>
   </div>
 </details>
