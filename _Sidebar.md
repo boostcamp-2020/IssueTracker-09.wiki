@@ -42,6 +42,11 @@
     <ul>
 <li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9_%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">3주차 회고록</a> 
 </li>
+<li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98(iOS)
+">3주차 회고록(iOS)</a> 
+
+</li>
+
     </ul>
   </div>
 </details>
