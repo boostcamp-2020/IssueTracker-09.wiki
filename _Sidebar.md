@@ -40,10 +40,12 @@
   <summary>🍗 3주차 회의록</summary>
   <div markdown="1">
     <ul>
-<li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9_%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">3주차 회고록</a> 
+<li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9_%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">3주차 그룹 세션</a> 
 </li>
 <li> <a href="https://github.com/boostcamp-2020/IssueTracker-09/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98(iOS)
-">3주차 회고록(iOS)</a> 
+">3주차 그룹세션(iOS)</a> 
+</li>
+<li> <a href=https://github.com/boostcamp-2020/IssueTracker-09/wiki/3%EC%A3%BC%EC%B0%A8-%EC%A0%80%EB%85%81-%ED%9A%8C%EA%B3%A0%EB%A1%9D">3주차 회고록</a> 
 
 </li>
   </div>
